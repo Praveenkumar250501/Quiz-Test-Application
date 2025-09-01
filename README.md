@@ -1,3 +1,4 @@
 # Quiz-Test-Application :
 
-I have created a quiz-test application for web design/webdevelopment using only html.
+Developed a quiz test platform with a login page, multi-page questions, and submission feature using only HTML.
+
